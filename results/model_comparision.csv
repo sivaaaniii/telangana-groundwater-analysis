@@ -1,0 +1,5 @@
+Model,Validation_MAE,Validation_RMSE,Validation_R2,Test_2025_MAE,Test_2025_RMSE,Test_2025_R2
+Linear Regression,1.5814,2.2144,0.5704,1.8962,2.3888,0.5269
+Random Forest,1.6300,2.4560,0.4715,NaN,NaN,NaN
+Decision Tree,1.8401,2.6852,0.3683,NaN,NaN,NaN
+Persistence Baseline,1.5434,2.3540,0.5145,1.5335,2.3113,0.5571

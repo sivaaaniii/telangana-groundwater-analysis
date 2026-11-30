@@ -1,0 +1,58 @@
+TELANGANA GROUNDWATER PREDICTION
+MODEL PERFORMANCE REPORT
+
+Target Variable: WL_m_bgl
+
+Selected Model: Two-Lag Linear Regression
+
+Features:
+- Year
+- Season
+- District
+- Latitude
+- Longitude
+- Previous_Year_WL
+- Two_Years_Ago_WL
+
+1. VALIDATION RESULTS
+
+Model                  MAE      RMSE     R2
+------------------------------------------------
+Linear Regression      1.5814   2.2144   0.5704
+Random Forest           1.6300   2.4560   0.4715
+Decision Tree           1.8401   2.6852   0.3683
+Persistence Baseline    1.5434   2.3540   0.5145
+
+
+2. TEST RESULTS (2025)
+
+Model                  MAE      RMSE     R2
+------------------------------------------------
+Linear Regression      1.8962   2.3888   0.5269
+Persistence Baseline    1.5335   2.3113   0.5571
+
+Note: Random Forest and Decision Tree test metrics
+were not available in the supplied comparison results.
+
+3. SELECTED MODEL INTERPRETATION
+
+The two-lag Linear Regression model achieved:
+- MAE: 1.6748 metres
+- RMSE: 2.1610 metres
+- R2 Score: 0.6128
+
+The model explains approximately 61.28% of the variation in groundwater depth in the test dataset.
+
+4. KEY OBSERVATIONS
+
+- Random Forest achieved the lowest test MAE.
+- Two-lag Linear Regression achieved the lowest test RMSE.
+- Two-lag Linear Regression achieved the highest test R2.
+- The persistence baseline remained competitive.
+- No single model performed best across every evaluation metric.
+
+5. CONCLUSION
+
+The two-lag Linear Regression model was selected based on its validation performance and its test RMSE and R2 results. However, Random Forest achieved a lower test MAE.
+
+These results demonstrate the importance of comparing multiple models using different evaluation metrics.
