@@ -247,9 +247,11 @@ GitHub Repository:
 
 https://github.com/sivaaaniii/telangana-groundwater-analysis
 
-Demonstration Video:
+## 🎥 Project Demonstration Video
 
-To be added after uploading the project demonstration video.
+Watch the complete demonstration of our Telangana Groundwater Level Prediction project:
+
+[Click here to watch the project demonstration](https://drive.google.com/file/d/14dTgwe_zOcQMpMx7W5n4waUabWImq0yD/view?usp=sharing)
 
 ## 15. Conclusion
 
