@@ -524,7 +524,7 @@ Overall, the project demonstrates how historical environmental monitoring data c
 https://github.com/sivaaaniii/telangana-groundwater-analysis
 
 **Project Demonstration Video:**  
-[Insert direct publicly accessible video URL]
+[Watch the Project Demonstration Video](https://drive.google.com/file/d/14dTgwe_zOcQMpMx7W5n4waUabWImq0yD/view?usp=sharing)
 
 The GitHub repository contains the project source code, Jupyter notebook, dataset documentation, saved machine-learning model, application code, dependencies and results.
 
